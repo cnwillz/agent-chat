@@ -1,0 +1,17 @@
+# SQLite database
+sqlite.db
+*.db
+
+# Build output
+agent-chat
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Coverage
+*.out
